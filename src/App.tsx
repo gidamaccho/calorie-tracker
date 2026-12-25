@@ -71,11 +71,14 @@ function App() {
         </div>
       </header>
 
-      <main className="max-w-md mx-auto px-4 py-6 flex flex-col gap-4 safe-x safe-bottom">
-        <CalorieSummary total={totalCalories} goal={goal} />
-        <MealForm onAdd={addMeal} />
-        <MealList meals={meals} onDelete={deleteMeal} />
-      </main>
+      {/* safe-* は px-4 などの余白を上書きするため、外側の要素に付ける */}
+      <div className="safe-x safe-bottom">
+        <main className="max-w-md mx-auto px-4 py-6 flex flex-col gap-4">
+          <CalorieSummary total={totalCalories} goal={goal} />
+          <MealForm onAdd={addMeal} />
+          <MealList meals={meals} onDelete={deleteMeal} />
+        </main>
+      </div>
     </div>
   );
 }

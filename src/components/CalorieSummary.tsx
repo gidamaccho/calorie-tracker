@@ -39,6 +39,8 @@ export const CalorieSummary = ({ total, goal }: Props) => {
       <div className="text-sm text-gray-500">
         {remaining > 0 ? (
           <span>あと <strong className="text-green-600">{remaining.toLocaleString()} kcal</strong></span>
+        ) : remaining === 0 ? (
+          <span className="text-red-500 font-medium">目標に到達</span>
         ) : (
           <span className="text-red-500 font-medium">目標を {Math.abs(remaining).toLocaleString()} kcal 超過</span>
         )}

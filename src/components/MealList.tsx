@@ -26,11 +26,11 @@ export const MealList = ({ meals, onDelete }: Props) => {
             key={meal.id}
             className="flex items-center justify-between bg-gray-50 rounded-xl px-4 py-3"
           >
-            <div className="flex flex-col">
-              <span className="text-sm font-medium text-gray-800">{meal.name}</span>
+            <div className="flex flex-col min-w-0">
+              <span className="text-sm font-medium text-gray-800 break-words">{meal.name}</span>
               <span className="text-xs text-gray-400">{formatTime(meal.time)}</span>
             </div>
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2 shrink-0 ml-2">
               <span className="text-sm font-semibold text-green-600">{meal.calories.toLocaleString()} kcal</span>
               <button
                 onClick={() => onDelete(meal.id)}
