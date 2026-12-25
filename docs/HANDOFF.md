@@ -5,7 +5,7 @@ Claude Code と Antigravity の連絡用。手順は [AGENTS.md](../AGENTS.md) �
 
 ## 現在の状態
 
-- 更新: 2026-12-25 / Claude Code / `claude/eager-darwin-o6sb9e`（`master` には未反映）
+- 更新: 2026-12-25 / Claude Code / `master`（`claude/eager-darwin-o6sb9e` から取り込み）
 - Antigravity の確認結果がまだなかったため、Claude Code が Chromium で動作を確認し、見つけた不具合を直した。
   - 朝9時（日本時間）より前の記録が、9時以降に表示されなくなる（日付が UTC 基準だった）
   - 開いたまま日付をまたぐと、前日の記録が残り、翌日の記録と混ざる
