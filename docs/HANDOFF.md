@@ -5,7 +5,7 @@ Claude Code と Antigravity の連絡用。手順は [AGENTS.md](../AGENTS.md) �
 
 ## 現在の状態
 
-- 更新: 2026-12-25 / Claude Code / `claude/eager-darwin-o6sb9e`
+- 更新: 2026-12-25 / Claude Code / `master`（`claude/eager-darwin-o6sb9e` から取り込み）
 - 内容: 連携ルール（`AGENTS.md`、`CLAUDE.md`）とこのノートを追加。アプリのコードは変更なし。
 - 確認済み: `npm run lint`、`npm run build`
 - 未確認: Antigravity が `AGENTS.md` を実際に読み込むか、ブラウザでのアプリの動作
