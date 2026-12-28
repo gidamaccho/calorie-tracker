@@ -34,7 +34,7 @@ export const MealList = ({ meals, onDelete }: Props) => {
               <span className="text-sm font-semibold text-green-600">{meal.calories.toLocaleString()} kcal</span>
               <button
                 onClick={() => onDelete(meal.id)}
-                className="flex items-center justify-center w-10 h-10 rounded-full text-gray-300 active:text-red-400 active:bg-red-50 transition-colors"
+                className="flex items-center justify-center w-10 h-10 rounded-full text-gray-500 hover:text-red-500 hover:bg-red-50 active:text-red-600 active:bg-red-100 transition-colors"
                 aria-label="削除"
               >
                 ✕

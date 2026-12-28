@@ -34,12 +34,12 @@ function App() {
   return (
     <div className="min-h-screen bg-gray-50">
       <header className="bg-white border-b border-gray-100 shadow-sm safe-top safe-x">
-        <div className="max-w-md mx-auto px-4 py-4 flex items-center justify-between">
+        <div className="max-w-md mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
           <div>
-            <h1 className="text-xl font-bold text-gray-800">🥗 カロリー管理</h1>
+            <h1 className="text-xl font-bold text-gray-800 whitespace-nowrap">🥗 カロリー管理</h1>
             <p className="text-xs text-gray-400 mt-0.5">{today}</p>
           </div>
-          <div className="flex items-center gap-2 text-sm text-gray-500">
+          <div className="flex items-center gap-2 text-sm text-gray-500 whitespace-nowrap">
             {editingGoal ? (
               <div className="flex items-center gap-2">
                 <input
