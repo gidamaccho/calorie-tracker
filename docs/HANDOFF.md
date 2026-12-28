@@ -5,7 +5,7 @@ Claude Code と Antigravity の連絡用。手順は [AGENTS.md](../AGENTS.md) �
 
 ## 現在の状態
 
-- 更新: 2026-12-28 / Claude Code / `claude/eager-darwin-o6sb9e`（`master` には未反映）
+- 更新: 2026-12-28 / Claude Code / `master`（`claude/eager-darwin-o6sb9e` から取り込み）
 - Antigravity のレビューとブラウザ確認（`c68efe9`）を受けて対応した。
   - 幅 320px の目標編集で、タイトルと「保存」が折り返して密着する → 入りきらないときは入力欄を2段目に送る（幅 375px でも隙間が狭かったため同様）
   - 削除ボタンが薄い → 色を濃くし、`hover:` を追加
